@@ -1,26 +1,24 @@
-# Hola, soy Frank 👋
+# Frank Hanccoccallo
 
-Estudiante de último ciclo de **Ingeniería de Sistemas (UNSA)** en Arequipa, Perú.
-Construyo aplicaciones web full stack y soluciones con **IA aplicada** (LLM, RAG, agentes y automatizaciones).
+Estudiante de último ciclo de Ingeniería de Sistemas en la Universidad Nacional de San Agustín (UNSA), Arequipa, Perú.
+Desarrollo aplicaciones web full stack y me enfoco en su calidad: pruebas automatizadas, validación funcional y análisis de seguridad del código.
 
-- 🚀 En producción: **[futurominero.com](https://futurominero.com)**: plataforma de formación y certificación con certificados verificables por QR, panel administrativo y chatbot con IA.
-- 🤖 Ahora: agentes de IA y automatizaciones (marketing, WhatsApp).
-- 🛠️ Desarrollo asistido por IA, con pruebas, revisión y documentación.
+### Tecnologías
 
-### Stack
-**Frontend:** React · TypeScript · Tailwind · Vite
-**Backend:** Django REST · NestJS · Spring Boot · PostgreSQL
-**IA:** APIs de LLM · RAG · embeddings · Qdrant · agentes
-**Móvil:** Flutter · Kotlin (Jetpack Compose)
-**DevOps:** Docker · Nginx · GitHub Actions · VPS
+- **Testing y QA:** PyTest, Selenium, pruebas unitarias y de integración, Semgrep
+- **Desarrollo web:** React, TypeScript, Django REST, NestJS, Spring Boot, PostgreSQL
+- **Herramientas:** Git, GitHub Actions, Docker, Nginx
 
-### Proyectos destacados
-| Proyecto | Qué es | Stack |
+### Proyectos
+
+| Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [Futuro Minero](https://futurominero.com) | Web de capacitación con certificados QR, panel admin y chatbot IA (en producción) | React, TS, Django REST, PostgreSQL, Docker |
-| [secfix](https://github.com/FrankProyectos/tais-secfix) | GitHub Action que detecta vulnerabilidades con Semgrep y las corrige y valida con un LLM | Python, Semgrep, LLM, GitHub Actions |
+| [Futuro Minero](https://futurominero.com) | Plataforma web de capacitación con panel administrativo y certificados verificables por QR | React, TypeScript, Django REST, PostgreSQL, Docker |
+| [secfix](https://github.com/FrankProyectos/tais-secfix) | Automatización en GitHub Actions que detecta vulnerabilidades en pull requests y valida sus correcciones | Python, Semgrep, GitHub Actions |
 | [PrecioClaro](https://github.com/FrankProyectos/ProyectoMercados) | App colaborativa para comparar precios de la canasta básica en Arequipa | Flutter, Firebase |
 | [Gestión de gimnasio](https://github.com/FrankProyectos/gym-sistema) | Sistema web de gestión de gimnasio | React, Django, PostgreSQL, Docker |
 | [Guía de museos de Arequipa](https://github.com/FrankProyectos/IDNP_PROYECTO_FINAL) | App Android con mapa interactivo y recorridos | Kotlin, Jetpack Compose |
 
-📫 fhanccoccalloa@unsa.edu.pe
+### Contacto
+
+[LinkedIn](https://www.linkedin.com/in/frank-duks-hanccoccallo-achircana-54b386314) · fhanccoccalloa@unsa.edu.pe
